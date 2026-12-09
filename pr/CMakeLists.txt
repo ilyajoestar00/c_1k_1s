@@ -1,3 +1,7 @@
 add_subdirectory("pr-01-masyvy")
 add_subdirectory("pr-02-tabulyatsiya")
 add_subdirectory("pr-02-ryadky")
+add_subdirectory("BinaryWeather")
+add_subdirectory("CountLines17")
+add_subdirectory("MatrixMultiplication17")
+add_subdirectory("StructsAndArrays")
